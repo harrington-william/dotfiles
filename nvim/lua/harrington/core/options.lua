@@ -24,6 +24,9 @@ opt.background = "dark"
 
 opt.backspace = "indent,eol,start"
 
+-- reload files changed on disk (e.g. by an AI tool outside Neovim)
+opt.autoread = true
+
 -- clipboard
 opt.clipboard:append("unnamedplus")
 

@@ -10,6 +10,9 @@ return {
 					})
 				end,
 
+				-- jdtls is managed by nvim-jdtls (plugins/lsp/jdtls.lua)
+				["jdtls"] = function() end,
+
 				["svelte"] = function()
 					require("lspconfig").svelte.setup({
 						capabilities = require("cmp_nvim_lsp").default_capabilities(),
@@ -39,6 +42,7 @@ return {
 				"eslint",
 				"clangd",
 				"gopls",
+				"jdtls",
 			},
 		},
 		dependencies = {
