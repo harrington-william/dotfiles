@@ -3,14 +3,13 @@ return {
 		"williamboman/mason-lspconfig.nvim",
 		opts = {
 			handlers = {
-				-- default handler: runs for every server Mason installs
+				-- Default handler: runs for every server Mason installs
 				function(server_name)
 					require("lspconfig")[server_name].setup({
 						capabilities = require("cmp_nvim_lsp").default_capabilities(),
 					})
 				end,
 
-				-- jdtls is managed by nvim-jdtls (plugins/lsp/jdtls.lua)
 				["jdtls"] = function() end,
 
 				["svelte"] = function()

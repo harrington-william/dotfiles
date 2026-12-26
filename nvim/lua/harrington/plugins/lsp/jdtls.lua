@@ -45,9 +45,21 @@ return {
 			})
 
 			local opts = { buffer = 0, silent = true }
-			vim.keymap.set("n", "<leader>jo", jdtls.organize_imports, vim.tbl_extend("force", opts, { desc = "Java organize imports" }))
-			vim.keymap.set("n", "<leader>jv", jdtls.extract_variable, vim.tbl_extend("force", opts, { desc = "Java extract variable" }))
-			vim.keymap.set("n", "<leader>jm", function() jdtls.extract_method(true) end, vim.tbl_extend("force", opts, { desc = "Java extract method" }))
+			vim.keymap.set(
+				"n",
+				"<leader>jo",
+				jdtls.organize_imports,
+				vim.tbl_extend("force", opts, { desc = "Java organize imports" })
+			)
+			vim.keymap.set(
+				"n",
+				"<leader>jv",
+				jdtls.extract_variable,
+				vim.tbl_extend("force", opts, { desc = "Java extract variable" })
+			)
+			vim.keymap.set("n", "<leader>jm", function()
+				jdtls.extract_method(true)
+			end, vim.tbl_extend("force", opts, { desc = "Java extract method" }))
 		end
 
 		vim.api.nvim_create_autocmd("FileType", { pattern = "java", callback = start })

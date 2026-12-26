@@ -8,31 +8,28 @@ opt.number = true
 opt.cursorline = true
 vim.api.nvim_set_hl(0, "CursorLine", { bg = "#2e3440", bold = true })
 
--- tabs & indentation
+-- Tabs & indentation
 opt.tabstop = 2
 opt.shiftwidth = 2
 opt.expandtab = true
 opt.autoindent = true
 
--- search
+-- Search
 opt.ignorecase = true
 opt.smartcase = true
 
--- theme
+-- Theme
 opt.termguicolors = true
 opt.background = "dark"
 
 opt.backspace = "indent,eol,start"
 
--- reload files changed on disk (e.g. by an AI tool outside Neovim)
+-- Reload files changed on disk
 opt.autoread = true
 
--- clipboard
+-- Clipboard
 opt.clipboard:append("unnamedplus")
 
--- windows
+-- Windows
 opt.splitright = true
 opt.splitbelow = true
-
-
-
