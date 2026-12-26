@@ -1,0 +1,47 @@
+custom-shader = shader/cursor_trail.glsl
+
+# Font
+# Uses the built-in JetBrains Mono
+font-size = 13
+# Spacing
+adjust-cell-height = 40%
+adjust-cell-width = 10%
+
+# Colors
+background = #232136
+foreground = #e0def4
+selection-background = #312f44
+selection-foreground = #e0def4
+cursor-color = #c26bc7
+cursor-text = #e0def4
+
+palette = 0=#393552
+palette = 1=#eb6f92
+palette = 2=#9ccfd8
+palette = 3=#f6c177
+palette = 4=#3e8fb0
+palette = 5=#c4a7e7
+palette = 6=#ea9a97
+palette = 7=#e0def4
+palette = 8=#817c9c
+palette = 9=#eb6f92
+palette = 10=#9ccfd8
+palette = 11=#f6c177
+palette = 12=#3e8fb0
+palette = 13=#c4a7e7
+palette = 14=#ea9a97
+palette = 15=#e0def4
+
+# Cursor & Shell
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+# Window
+background-opacity = 0.85
+background-blur = 24
+window-padding-x = 10
+window-padding-y = 5
+window-width = 80
+window-height = 25
+macos-titlebar-style = tabs
